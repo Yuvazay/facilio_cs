@@ -1,0 +1,15 @@
+# docker compose up --build   ->  http://localhost:8501
+# For Ollama on the host, set OLLAMA_URL=http://host.docker.internal:11434 in .env.
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:8501:8501"
+    env_file: .env
+    environment:
+      OUTPUT_DIR: /app/output
+    volumes:
+      - ./output:/app/output
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped

@@ -1,0 +1,4 @@
+- Harbour Property Group reported NZ$310M revenue in FY2025. Source: https://www.harbourproperty.example/annual-report-2025 (2025-08-20)
+- It employs 1,200 people across 14 New Zealand cities. Source: https://www.harbourproperty.example/about (2025-08-20)
+- Facilities management sits in its Property Services division. Source: https://www.harbourproperty.example/investors (2025-08-20)
+- This line has no URL, so it is dropped.

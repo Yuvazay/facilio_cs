@@ -1,0 +1,10 @@
+.git
+.venv
+.env
+briefs
+output
+tests
+**/__pycache__
+.pytest_cache
+.ruff_cache
+*.docx

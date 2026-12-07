@@ -1,0 +1,3 @@
+# Copy to config/known_customers.txt (gitignored) and list Facilio customers,
+# one per line. The checker fails any story that names one of them (rule 5),
+# on top of the companies intake finds in each brief.

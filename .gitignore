@@ -1,0 +1,18 @@
+# Confidential inputs and outputs (CLAUDE.md hard rule 1)
+briefs/
+output/
+research_notes.md
+config/known_customers.txt
+*.docx
+/*.pdf
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
